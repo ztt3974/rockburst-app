@@ -1,0 +1,9 @@
+# 深部工程岩爆风险等级智能预测与评估系统 V1.0.0 —— 依赖清单（版本锁定，云部署/本地运行均按此安装）
+# 安装命令：pip install -r requirements.txt
+streamlit==1.41.1
+scikit-learn==1.5.2
+joblib==1.4.2
+numpy==1.26.4
+pandas==2.2.3
+openpyxl==3.1.5
+plotly==5.24.1
